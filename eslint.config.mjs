@@ -51,7 +51,7 @@ export default [
       'eslintComments/no-use': 'off',
       'eslintComments/no-unused-disable': 'off',
       'i18n-text/no-en': 'off',
-      'importPlugin/no-namespace': 'off',
+      'import/no-namespace': 'off',
       'no-console': 'off',
       'no-unused-vars': 'off',
       semi: 'off',
